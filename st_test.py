@@ -34,8 +34,10 @@ Two (or more) newline characters in a row will result in a hard return.
 '''
 st.markdown(multi)
 
+
+picfile = st.file_uploader('Choose a file', type=['png', 'jpg'])
 st.image(
-    "gadwall.png",
+    picfile,
     caption="Sunrise by the mountains",
     alt="Sunrise over a mountain ridge",
 )
