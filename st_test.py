@@ -35,7 +35,7 @@ Two (or more) newline characters in a row will result in a hard return.
 st.markdown(multi)
 
 st.image(
-    "/home/mkpaulkim/Dropbox/Camera Uploads/gadwall.png",
+    "gadwall.png",
     caption="Sunrise by the mountains",
     alt="Sunrise over a mountain ridge",
 )
